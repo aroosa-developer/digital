@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  background-image: url("midnight-moonlit-clocktower-stockcake.jpg");
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+}
+
+
+/* Main Clock Box */
+.container {
+    margin-left: 9%;
+    margin-top: 14%;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px 50px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+    width: 100%;
+    max-width: 380px;
+}
+
+.container h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+#clock {
+    font-size: 60px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+#date {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    body {
+        position: fixed;
+
+        justify-content: center; /* MOBILE → center */
+        padding-left: 0;
+    }
+
+    .container {
+        margin-top: 69%;
+        margin-left: 5%;
+        padding: 20px 25px;
+        max-width: 300px;
+    }
+
+    #clock {
+        font-size: 42px;
+    }
+
+    #date {
+        font-size: 18px;
+    }
+}
